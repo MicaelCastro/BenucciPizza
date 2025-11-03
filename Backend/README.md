@@ -10,6 +10,8 @@ Fornece API REST para gerir clientes, funcionários (administradores), produtos 
 
 🗂️ ESTRUTURA DE FICHEIROS
 --------------------------
+
+```
 Backend/
  └─ BenucciPizzaBackend/
      ├─ src/
@@ -42,7 +44,7 @@ Backend/
      │       └─ resources/
      │           └─ application.properties  <-- Configuração da base de dados
      └─ pom.xml  <-- Dependências Maven
-
+```
 
 
 ⚙️ CONFIGURAÇÃO DA BASE DE DADOS
