@@ -1,0 +1,660 @@
+/* ==================== ESTILOS GERAIS ==================== */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #fff8e6;
+  padding: 20px;
+  margin: 0
+}
+
+h1, h2 {
+  color: #d34d00;
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+p {
+    text-align: center;
+    font-size: 20px;
+    max-width: 600px;
+    margin: 0 auto 2rem auto;
+}
+
+/* ==================== NAVEGAÇÃO (MENU) ==================== */
+nav {
+  display: flex;               
+  justify-content: center;
+  gap: 20px;                   
+  flex-wrap: wrap;            
+  margin-bottom: 2rem;
+}
+
+nav a {
+  font-size: 20px;
+  margin-right: 20px;
+  text-decoration: none;
+  color: #29b92b;
+  padding: 8px 15px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  box-shadow: 0 2px 5px rgba(41, 185, 43, 0.3);
+}
+
+nav a:hover,
+nav a:focus {
+  background-color: #29b92b;
+  color: white;
+  box-shadow: 0 4px 10px rgba(41, 185, 43, 0.6);
+  text-decoration: none;
+  outline: none;
+}
+
+nav a:active {
+  background-color: #1e8f1c;
+  box-shadow: 0 2px 5px rgba(30, 143, 28, 0.7);
+}
+
+/* ==================== FORMULÁRIOS ==================== */
+form {
+  margin-top: 20px;
+}
+
+.campo-form {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  max-width: 350px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #d35400;
+  font-size: 1.1em;
+}
+
+input[type="text"],
+select {
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #d35400;
+  border-radius: 6px;
+  transition: border-color 0.3s ease;
+}
+
+input[type="text"]:focus,
+select:focus {
+  border-color: #e67e22;
+  outline: none;
+  box-shadow: 0 0 8px rgba(230, 126, 34, 0.5);
+}
+
+/* Mensagens inline */
+#mensagem-confirmacao {
+  margin-top: 15px;
+  font-weight: bold;
+  color: green;
+}
+
+/* Lista de pizzas selecionadas */
+#lista-pizzas-selecionadas {
+  max-width: 350px;   
+  margin: 0 auto 40px auto;      
+  padding-left: 0;      
+  list-style-position: inside;
+  text-align: left;
+}
+
+
+/* ==================== TABELAS ==================== */
+table {
+  width: 80%;
+  margin: 0 auto 20px auto;
+  border-collapse: collapse;
+  box-shadow: 0 0 10px rgba(211, 84, 0, 0.3);
+  background-color: #fff9f0;
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: center;
+  font-size: 1.1em;
+  border: none;
+}
+
+th {
+  background-color: #d35400;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+tr:hover {
+  background-color: #fbe3d1;
+  cursor: default;
+}
+
+/* Imagens das pizzas */
+.img-pizza {
+  width: 120px;   /* largura ideal */
+  height: auto;   /* mantém proporção */
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+/* ==================== BOTÕES ==================== */
+button {
+  background-color: #d35400;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(211, 84, 0, 0.4);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #e67e22;
+  transform: scale(1.05);
+}
+
+button:active {
+  background-color: #ba4a00;
+  transform: scale(0.95);
+}
+
+button:focus {
+  outline: 2px solid #f39c12;
+  outline-offset: 3px;
+}
+
+
+
+/* ==================== BOTÕES ESPECIAIS ==================== */
+#adicionar-pizza,
+form > button[type="submit"] {
+  display: block;
+  margin: 20px auto; 
+  max-width: 200px; 
+  width: 100%;     
+}
+
+/* ==================== BOTÃO GERAR RELATÓRIO ==================== */
+#abrirModalRelatorio {
+  display: block;          
+  margin: 20px auto;       
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #d35400;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(211,84,0,0.4);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#abrirModalRelatorio:hover {
+  background-color: #e67e22;
+  transform: scale(1.05);
+}
+
+#abrirModalRelatorio:active {
+  background-color: #ba4a00;
+  transform: scale(0.95);
+}
+
+/* ==================== LOGO ==================== */
+#logo {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+  height: auto;
+ }
+
+ /* ==================== LOGO PEQUENO AO LADO DO TÍTULO ==================== */
+.header-logo {
+  display: flex;           /* coloca logo e título na mesma linha */
+  align-items: center;     /* alinha verticalmente */
+  gap: 10px;               /* espaço entre logo e título */
+  justify-content: center; /* centra horizontalmente */
+  margin-bottom: 20px;     /* espaço abaixo do cabeçalho */
+}
+
+.header-logo img {
+  width: 200px;             /* tamanho pequeno do logo */
+  height: auto;            /* mantém proporção */
+}
+
+/* ==================== SELECTOR DE IDIOMAS/BOTÕES COM BANDEIRAS ==================== */
+#language-select {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#language-select .lang-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin: 0 8px;
+  padding: 0;
+}
+
+#language-select .lang-btn img {
+  width: 35px;
+  height: auto;
+}
+
+/* ---------------- LOGIN E REGISTO LADO A LADO ---------------- */
+.container-login {
+  display: flex;
+  justify-content: center;   /* centra no ecrã */
+  align-items: flex-start;   /* alinha pelo topo */
+  gap: 40px;                 /* espaço entre login e registo */
+  margin-top: 30px;
+  flex-wrap: wrap;           /* em ecrãs pequenos ficam em baixo */
+}
+
+.form-section {
+  flex: 1;
+  min-width: 280px;          /* largura mínima para não encolher demais */
+  max-width: 400px;          /* largura máxima para manter bonito */
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* opcional: esconde a linha vertical, já não precisas dela */
+.divider {
+  display: none;
+}
+
+/* ==================== BOTÃO DISCRETO LOGIN ADMINISTRADOR ==================== */
+#admin-login {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  font-size: 18px;
+  text-decoration: none;
+  color: #555;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 0.3s;
+  z-index: 1000; 
+}
+
+#admin-login:hover {
+  opacity: 1;
+}
+
+/* ==================== SAUDAÇÃO DO CLIENTE ==================== */
+#nome-cliente {
+  text-align: center;
+  font-size: 1.5rem;
+  color: #150e09;
+  margin: 20px 0;
+}
+
+/* Saudação ao cliente */
+#saudacao-cliente {
+  text-align: center;
+  font-size: 1.5rem;
+  color: #0d0907;
+  margin: 20px 0;
+}
+
+/* Container do resumo do pedido */
+#pedido-resumo {
+  text-align: center;   
+  margin: 20px auto;
+}
+
+/* Lista de itens do pedido */
+#itens-pedido {
+  display: inline-block;   
+  text-align: left;        
+  list-style-position: inside;
+  padding-left: 0;
+  font-size: 1.1rem;
+}
+
+/* ==================== MODAL RELATÓRIO ==================== */
+.modal {
+  display: none; /* escondido por defeito */
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto; 
+  background-color: rgba(0, 0, 0, 0.5); 
+}
+
+.modal-content {
+  background-color: #fff9f0;
+  margin: 10% auto; 
+  padding: 20px;
+  border: 2px solid #d35400;
+  border-radius: 10px;
+  width: 90%;
+  max-width: 400px;
+  box-shadow: 0 8px 16px rgba(211, 84, 0, 0.4);
+  position: relative;
+}
+
+.modal-content h3 {
+  text-align: center;
+  color: #d34d00;
+  margin-bottom: 15px;
+}
+
+.modal-content label {
+  font-weight: 600;
+  color: #d35400;
+  display: block;
+  margin: 10px 0 5px 0;
+}
+
+.modal-content input[type="date"] {
+  width: 100%;
+  padding: 8px;
+  font-size: 16px;
+  border: 2px solid #d35400;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  box-sizing: border-box;
+}
+
+.modal-content button {
+  display: block;
+  margin: 15px auto 0 auto;
+  padding: 10px 20px;
+}
+
+.modal-content .close {
+  color: #d34d00;
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.modal-content .close:hover {
+  color: #e67e22;
+}
+
+.erro-relatorio {
+  color: red;
+  font-weight: bold;
+  text-align: center;
+  display: none;
+  margin-top: 5px;
+}
+
+/* ==================== FILTRO DE PROCURA DE CLIENTES ==================== */
+.cliente-busca {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;    
+  gap: 10px;            
+}
+
+.cliente-botoes {
+  display: flex;
+  gap: 10px;              
+  justify-content: center; 
+}
+
+/* ==================== NOVO PRODUTO ==================== */
+.novo-produto {
+    display: flex;
+    justify-content: center; /* centraliza horizontalmente */
+    align-items: center;     /* alinha verticalmente */
+    gap: 10px;               /* espaço entre inputs e botão */
+    flex-wrap: wrap;          /* quebra linha se necessário em telas pequenas */
+    margin-top: 15px;
+    margin-bottom: 30px;
+}
+
+.novo-produto input {
+    padding: 8px;
+    font-size: 16px;
+    border: 2px solid #d35400;
+    border-radius: 6px;
+    width: 150px; /* largura uniforme para os inputs */
+}
+
+.novo-produto button {
+    padding: 10px 20px;
+    background-color: #d35400;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(211,84,0,0.4);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.novo-produto button:hover {
+    background-color: #e67e22;
+    transform: scale(1.05);
+}
+
+.novo-produto button:active {
+    background-color: #ba4a00;
+    transform: scale(0.95);
+}
+
+/* ==================== FORMULÁRIO DE RESERVA ==================== */
+#reserva-form {
+  max-width: 400px;
+  margin: 0 auto 40px auto;
+  padding: 20px;
+  border: 2px solid #d35400;
+  border-radius: 10px;
+  background-color: #fff9f0;
+  box-shadow: 0 4px 8px rgba(211,84,0,0.3);
+}
+
+#reserva-form .campo-form {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+#reserva-form label {
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #d35400;
+}
+
+#reserva-form input {
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #d35400;
+  border-radius: 6px;
+  transition: border-color 0.3s ease;
+}
+
+#reserva-form input:focus {
+  border-color: #e67e22;
+  outline: none;
+  box-shadow: 0 0 8px rgba(230,126,34,0.5);
+}
+
+#reserva-form button {
+  display: block;
+  margin: 20px auto 0 auto;
+  padding: 10px 20px;
+  background-color: #d35400;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(211,84,0,0.4);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#reserva-form button:hover {
+  background-color: #e67e22;
+  transform: scale(1.05);
+}
+
+#reserva-form button:active {
+  background-color: #ba4a00;
+  transform: scale(0.95);
+}
+
+#mensagem-reserva {
+  text-align: center;
+  font-weight: bold;
+  color: green;
+  margin-top: 15px;
+}
+
+#mensagem-reserva.error {
+  color: red;
+}
+
+/* ==================== LOGIN ADMINISTRADOR ==================== */
+body, html {
+    height: 100%;
+    margin: 0;
+}
+
+.login-container {
+    display: flex;
+    justify-content: center; /* centraliza horizontalmente */
+    align-items: center;     /* centraliza verticalmente */
+    height: 100vh;           /* altura total da viewport */
+    background-color: #fff8e6; /* opcional: mesma cor de fundo da dashboard */
+}
+
+.form-section {
+    width: 100%;
+    max-width: 520px;
+    padding: 30px;
+    border: 2px solid #d35400;
+    border-radius: 10px;
+    background-color: #fff9f0;
+    box-shadow: 0 4px 8px rgba(211, 84, 0, 0.3);
+    text-align: center;
+}
+
+.form-section input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 2px solid #d35400;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.form-section button {
+    width: 50%;
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #d35400;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.form-section button:hover {
+    background-color: #e67e22;
+    transform: scale(1.05);
+}
+
+.message {
+    margin-top: 10px;
+    font-weight: bold;
+    color: red;
+}
+
+
+/* ==================== RESPONSIVIDADE ==================== */
+
+/* Responsividade para telas até 800px */
+@media (max-width: 800px) {
+  .container-login {
+    flex-direction: column;
+    align-items: center;
+  }
+  .divider { display: none; }
+}
+
+/* Responsividade para telas até 600px */
+@media (max-width: 600px) {
+  body {
+    padding: 15px 10px;
+  }
+
+  h1 {
+    font-size: 2rem;
+  }
+
+  p {
+    font-size: 1.1rem;
+    max-width: 100%;
+  }
+
+  nav {
+    flex-direction: column;  
+    gap: 10px;
+  }
+
+  nav a {
+    min-width: auto;
+    font-size: 1.1rem;
+    padding: 12px;
+  }
+  
+  #logo {
+    width: 150px;
+  }
+}
+
+/* ==================== RESPONSIVIDADE TABELA E IMAGENS ==================== */
+@media (max-width: 768px) {
+  table {
+    width: 95%; /* tabela ocupa quase toda a largura */
+  }
+
+  th, td {
+    font-size: 0.95rem;
+    padding: 8px 10px;
+  }
+
+  .img-pizza {
+    width: 80px; /* reduz imagens em tablets e ecrãs pequenos */
+    height: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  table {
+    font-size: 0.9rem;
+  }
+
+  th, td {
+    padding: 6px 8px;
+  }
+
+  .img-pizza {
+    width: 60px; /* reduz imagens em telemóveis */
+  }
+}

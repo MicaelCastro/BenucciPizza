@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ementa Benucci</title>
+  <link rel="icon" type="image/x-icon" href="images/favicon.png"> 
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="header-logo">
+  <img src="images/pizzaLogo.png" alt="Logo da Benucci's Pizza">
+  <h1 data-i18n="ementa.header">Ementa da Pizzaria Benucci</h1>   
+  </header>                                  
+  <br>
+  <br>
+  <br>
+  <table id="tabela-produto" border="1" cellspacing="0" cellpadding="5" style="margin: 0 auto;">     <!-- Tabela centralizada com bordas -->
+    <thead>
+      <tr>
+        <th data-i18n="ementa.table.product">Pizza</th>     
+        <th data-i18n="ementa.table.description">Descrição</th>                                          <!-- Cabeçalho da coluna para nome da pizza, traduzível -->
+        <th data-i18n="ementa.table.price">Preço (€)</th>                                           <!-- Cabeçalho da coluna para preço, traduzível -->
+        <th data-i18n="ementa.table.image">Imagem</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- linhas da tabela carregadas via JS --> <!-- Local onde as pizzas serão inseridas dinamicamente -->
+    </tbody>
+  </table>
+
+  <br>
+  <br>
+  <br>
+  <button onclick="window.location.href='index.html'" data-i18n="ementa.back">← Voltar</button>    <!-- Botão para voltar à página inicial, texto traduzível -->
+
+  <script src="i18n.js" defer></script>                                                            <!-- Script para tradução, carregado de forma assíncrona -->
+  <script src="ementa.js"></script>                                                                <!-- Script para carregar dados da ementa e preencher a tabela -->
+</body>
+</html>

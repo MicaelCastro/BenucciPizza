@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />   <!-- Meta tag para responsividade -->
+  <title>Benucci's Pizza</title>                                       <!-- Título da aba -->
+  <link rel="icon" type="image/x-icon" href="images/favicon.png">    <!-- Ícone da aba (favicon) -->
+  <link rel="stylesheet" href="estilo.css">                          <!-- Folha de estilos externa -->
+</head>
+<body>
+
+<!-- Botão discreto para login de funcionário/admin -->
+  <a href="adminLogin.html" id="admin-login" aria-label="Login de Funcionário/Admin">🔒</a>
+
+  <div id="language-select">                                           <!-- Seção de seleção de idioma -->
+    <button class="lang-btn" data-lang="pt" aria-label="Português">    <!-- Botão português -->
+      <img src="images/pt.png" alt="Português" />                      <!-- Bandeira PT -->
+    </button>
+    <button class="lang-btn" data-lang="uk" aria-label="English">      <!-- Botão inglês -->
+      <img src="images/uk.png" alt="English" />                        <!-- Bandeira UK -->
+    </button>
+    <button class="lang-btn" data-lang="it" title="Italiano">          <!-- Botão italiano -->
+    <img src="images/it.png" alt="Italiano" />                         <!-- Bandeira IT -->
+  </button>
+  </div>
+
+  <h1 data-i18n="index.welcome">🍕 Bem-vindo à Benucci's Pizza</h1>   <!-- Mensagem de boas-vindas -->
+  <br />
+  <br />
+  <nav>      
+    <a href="sobreNos.html" data-i18n="index.aboutUs">Sobre Nós</a>                                                         <!-- Navegação principal -->
+    <a href="ementa.html" data-i18n="index.menu">Ementa</a>       <!-- Link para ementa -->
+    <a href="login.html" data-i18n="index.order">Encomendar</a>    <!-- Link para pedido -->
+    <a href="reservar.html" data-i18n="index.reserve">Reservar</a>
+  </nav>
+  <br />
+  <br />
+  <p data-i18n="index.description">Temos as melhores pizzas da cidade!</p>        <!-- Descrição -->
+  <br />
+  <br />
+  <img id="logo" src="images/pizzaLogo.png" alt="Logo da Benucci's Pizza" />      <!-- Logótipo -->
+  <br>
+  <br>
+  <p data-i18n="index.contact">Contacto: 964257840</p>
+  <p>E-mail: geral@benuccispizza.pt</p>
+  <p data-i18n="index.address">Morada: Rua dos Conquistadores, 14, 4800-854, Guimarães</p> 
+  
+  <script src="i18n.js"></script>                                     <!-- Script usado para tradução -->
+</body>
+</html>

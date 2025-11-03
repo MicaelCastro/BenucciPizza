@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fazer Pedido - Benucci's Pizza</title>
+  <link rel="icon" type="image/x-icon" href="images/favicon.png">
+  <link rel="stylesheet" href="estilo.css" />
+</head>
+<body>
+  <header class="header-logo">
+  <img src="images/pizzaLogo.png" alt="Logo da Benucci's Pizza">
+  <h1 data-i18n="pedido.title">Fazer um Pedido</h1>  
+  </header>                                                 <!-- Título principal com chave para tradução -->
+  <br>  
+  <br>
+<button id="btn-logout">Logout</button>
+  <br>
+  <br>
+  <!-- Saudação cliente -->
+  <h2 id="saudacao-cliente"></h2>
+  <br>
+  <br>
+  <form id="form-pedido">                                                                             <!-- Formulário para envio do pedido -->
+    <div class="campo-form">                                                                            <!-- Campo para seleção de pizza -->
+    <label for="select-pizza" data-i18n="pedido.choosePizza">Escolha uma pizza:</label>               <!-- Rótulo para select -->
+    <select id="select-pizza" name="pizza"></select>
+  </div>
+  <br>
+
+  <button type="button" id="adicionar-pizza" data-i18n="pedido.addPizza">Adicionar Pizza</button>     <!-- Botão para adicionar pizza à lista -->
+  <br>
+  <br>
+
+  <h2 style="text-align: center;" data-i18n="pedido.selectedPizzas">Pizzas selecionadas:</h2>
+  <ul id="lista-pizzas-selecionadas"></ul>
+  <p id="total-preco"></p> <!-- Aqui será mostrado o total -->
+  <br>
+
+  <div class="campo-form">
+    <label for="observacoes" data-i18n="pedido.notes">Observações:</label>
+    <textarea id="observacoes" name="observacoes"></textarea>
+    <br>
+    <p data-i18n="pedido.allergyNotice" style="font-size: 0.9em; color: #555;">
+    Por favor, indique aqui se possui alguma alergia ou se deseja que certos ingredientes não sejam incluídos.
+  </p>
+  </div>
+  <br>
+  <br>
+
+  <button type="submit" data-i18n="pedido.sendOrder">Enviar Pedido</button>
+  </form>
+
+  <p id="mensagem-confirmacao"></p>
+
+  <script src="i18n.js"></script>
+  <script src="pedido.js"></script>
+</body>
+</html>

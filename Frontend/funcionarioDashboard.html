@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard Funcionário - Benucci's Pizza</title>
+  <link rel="icon" type="image/x-icon" href="images/favicon.png"> 
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+</head>
+<body>
+
+<h1>Dashboard</h1>
+
+<!-- Pedidos -->
+<section id="pedidos-section">
+  <h2>Pedidos</h2>
+  <table id="pedidos-table">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Cliente</th>
+        <th>Data</th>
+        <th>Total</th>
+        <th>Observações</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+</section>
+
+<!-- Clientes -->
+<section id="clientes-section">
+  <h2>Clientes</h2>
+  <table id="clientes-table">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nome</th>
+        <th>Contacto</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+  <div class="cliente-busca">
+  <input type="text" id="inputContacto" placeholder="Procurar por contacto">
+  <button id="btnProcurarCliente">Procurar</button>
+  <button id="btnLimparCliente">Limpar</button>
+  </div>
+</section>
+
+<!-- Secções Admin -->
+<section id="admin-section" class="admin-only">
+  
+  <!-- Botão para abrir modal produtos -->
+<h2>Produtos</h2>
+<button id="abrirModalProdutos">Gerir Produtos</button>
+
+<!-- Modal Produtos -->
+<div id="modalProdutos" class="modal">
+  <div class="modal-content">
+    <span class="close" id="fecharModalProdutos">&times;</span>
+    <h3>Gestão de Produtos</h3>
+    
+    <div class="novo-produto">
+      <input type="text" id="produtoNome" placeholder="Nome">
+      <input type="number" id="produtoPreco" placeholder="Preço (€)" step="0.01">
+      <input type="text" id="produtoDescricao" placeholder="Descrição">
+      <button id="btnAdicionarProduto">Adicionar Produto</button>
+    </div>
+
+    <table id="produtos-table-modal">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Nome</th>
+          <th>Preço</th>
+          <th>Descrição</th>
+          <th>Ações</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</div>
+
+  <!-- Funcionários -->
+  <h2>Funcionários</h2>
+  <button id="abrirModalFuncionarios">Gerir Funcionários</button>
+  <!-- Modal Funcionários -->
+  <div id="modalFuncionarios" class="modal">
+    <div class="modal-content">
+      <span class="close" id="fecharModalFuncionarios">&times;</span>
+      <h3>Gestão de Funcionários</h3>
+      <div class="novo-funcionario">
+        <input type="text" id="novoFuncionarioNome" placeholder="Nome">
+        <input type="password" id="novoFuncionarioSenha" placeholder="Senha">
+        <button id="btnAdicionarFuncionario">Adicionar Funcionário</button>
+      </div>
+      <table id="funcionarios-table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Nome</th>
+            <th>Ações</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- Relatórios -->
+  <h2>Relatórios</h2>
+  <button id="abrirModalRelatorio">Gerar Relatório de Pedidos</button>
+  <div id="modalRelatorio" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h3>Selecionar Período para o Relatório</h3>
+      <label for="dataInicioModal">Data Início:</label>
+      <input type="text" id="dataInicioModal" placeholder="dd/mm/yyyy">
+      <label for="dataFimModal">Data Fim:</label>
+      <input type="text" id="dataFimModal" placeholder="dd/mm/yyyy">
+      <p id="erroRelatorio" class="erro-relatorio"></p>
+      <button id="gerarRelatorioModal">Gerar Relatório</button>
+    </div>
+  </div>
+</section>
+
+<br>
+<button onclick="logout()">Logout</button>
+
+<script src="funcionarioDashboard.js"></script>
+</body>
+</html>

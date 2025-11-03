@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login Funcionário - Benucci's Pizza</title>
+  <link rel="icon" type="image/x-icon" href="images/favicon.png"> 
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+ 
+  <div class="form-section">
+  <h1>Login Funcionário/Admin</h1>
+  <form id="funcionarioLoginForm">
+    <div class="campo-form">
+      <label for="nome">Nome de utilizador</label>
+      <input type="text" id="nome" name="nome" placeholder="Nome de utilizador" required>
+    </div>
+    <div class="campo-form">
+      <label for="senha">Senha</label>
+      <input type="password" id="senha" name="senha" placeholder="Senha" required>
+    </div>
+
+    <div class="campo-form">
+      <label>Login como:</label>
+      <input type="radio" id="tipoFunc" name="tipoLogin" value="func" checked>
+      <label for="tipoFunc">Funcionário</label>
+      <input type="radio" id="tipoAdmin" name="tipoLogin" value="admin">
+      <label for="tipoAdmin">Administrador</label>
+    </div>
+
+    <button type="submit">Login</button>
+    <p class="message" id="message"></p>
+  </form>
+  <button onclick="window.location.href='index.html'">← Voltar</button>
+</div>
+
+<script src="funcionarioLogin.js"></script>
+</body>
+</html>

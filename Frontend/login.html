@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login / Registo Cliente - Benucci's Pizza</title>
+  <link rel="icon" type="image/x-icon" href="images/favicon.png"> 
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="header-logo">
+  <img src="images/pizzaLogo.png" alt="Logo da Benucci's Pizza">
+  <h1 data-i18n="login.title">Login / Registo</h1>
+</header>
+<br>
+<br>
+
+<button onclick="window.location.href='index.html'" data-i18n="login.back">← Voltar</button>
+    
+  <div class="container-login">
+    <!-- Login à esquerda -->
+    <div class="form-section">
+      <h2 data-i18n="login.titleLogin">Iniciar Sessão</h2>
+      <div class="campo-form">
+        <label for="login-contacto" data-i18n="login.contactLabel">Contacto:</label>
+        <input type="text" id="login-contacto" data-i18n="login.contactPlaceholder" placeholder="Contacto">
+      </div>
+      <div class="campo-form">
+        <label for="login-password" data-i18n="login.passwordLabel">Senha:</label>
+        <input type="password" id="login-password" data-i18n="login.passwordPlaceholder" placeholder="Senha">
+      </div>
+      <button type="button" id="btn-login" data-i18n="login.loginBtn">Entrar</button>
+      <p id="mensagem-login"></p>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Registo à direita -->
+    <div class="form-section">
+      <h2 data-i18n="login.titleRegister">Registar</h2>
+      <div class="campo-form">
+        <label for="register-nome" data-i18n="login.nameLabel">Nome:</label>
+        <input type="text" id="register-nome" data-i18n="login.namePlaceholder" placeholder="Nome">
+      </div>
+      <div class="campo-form">
+        <label for="register-contacto" data-i18n="login.contactLabel">Contacto:</label>
+        <input type="text" id="register-contacto" data-i18n="login.contactPlaceholder" placeholder="Contacto">
+      </div>
+      <div class="campo-form">
+        <label for="register-password" data-i18n="login.passwordLabel">Senha:</label>
+        <input type="password" id="register-password" data-i18n="login.passwordPlaceholder" placeholder="Senha">
+      </div>
+      <button type="button" id="btn-register" data-i18n="login.registerBtn">Registar</button>
+      <p id="mensagem-registo"></p>
+    </div>
+  </div>
+
+  <script src="i18n.js" defer></script>
+  <script src="login.js" defer></script>
+</body>
+</html>

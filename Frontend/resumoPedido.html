@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="resumo.title">Resumo do Pedido - Benucci's Pizza</title>
+  <link rel="icon" type="image/x-icon" href="images/favicon.png">
+  <link rel="stylesheet" href="estilo.css"/>
+</head>
+<body>
+
+  <header class="header-logo">
+  <img src="images/pizzaLogo.png" alt="Logo da Benucci's Pizza">
+  <h1 data-i18n="resumo.title">Resumo do Pedido</h1>
+  </header>
+  <br>
+
+  <h2 id="saudacao-cliente"></h2>
+  <br>
+
+  <div id="pedido-resumo">
+    <div id="lista-pizzas-resumo"></div>
+    <br><br>
+
+    <p>
+      <span data-i18n="resumo.total">Total</span>: 
+      <span id="total-preco-resumo">€0.00</span>
+    </p>
+    <p>
+      <span data-i18n="resumo.notes">Observações</span>: 
+      <span id="observacoes-resumo">—</span>
+    </p>
+    <br>
+
+    <div class="campo-form">
+      <label for="metodo-pagamento" data-i18n="resumo.paymentMethod">Método de Pagamento:</label>
+      <select id="metodo-pagamento">
+        <option value="multibanco" data-i18n="resumo.multibanco">Multibanco</option>
+        <option value="mbway" data-i18n="resumo.mbway">MBWay</option>
+        <option value="credito" data-i18n="resumo.creditCard">Cartão de Crédito</option>
+      </select>
+    </div>
+    <br>
+
+    <button id="efetuar-pagamento" data-i18n="resumo.pay">Efetuar Pagamento</button>
+    <p id="mensagem-confirmacao" style="color: green; font-weight: bold;"></p>
+  </div>
+
+  <script src="i18n.js"></script>
+  <script src="resumoPedido.js"></script>
+</body>
+</html>

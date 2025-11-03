@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard Administrador - Benucci's Pizza</title>
+  <link rel="icon" type="image/x-icon" href="images/favicon.png"> 
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+</head>
+<body>
+
+<header class="header-logo">
+<img src="images/pizzaLogo.png" alt="Logo da Benucci's Pizza">
+<h1>Dashboard</h1>
+</header>
+<br>
+
+<!-- Pedidos -->
+<section id="pedidos-section">
+  <h2>Pedidos</h2>
+  <table id="pedidos-table">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Cliente</th>
+        <th>Data</th>
+        <th>Total</th>
+        <th>Observações</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <!-- Botão Gerar Relatório por baixo da tabela de pedidos -->
+  <button id="abrirModalRelatorio">Gerar Relatório de Pedidos</button>
+  <div id="modalRelatorio" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h3>Selecionar Período para o Relatório</h3>
+      <label for="dataInicioModal">Data Início:</label>
+      <input type="text" id="dataInicioModal" placeholder="dd/mm/yyyy">
+      <label for="dataFimModal">Data Fim:</label>
+      <input type="text" id="dataFimModal" placeholder="dd/mm/yyyy">
+      <p id="erroRelatorio" class="erro-relatorio"></p>
+      <button id="gerarRelatorioModal">Gerar Relatório</button>
+    </div>
+  </div>
+</section>
+<br>
+
+<!-- Clientes -->
+<section id="clientes-section">
+  <h2>Clientes</h2>
+  <table id="clientes-table">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nome</th>
+        <th>Contacto</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+  <div class="cliente-busca">
+  <input type="text" id="inputContacto" placeholder="Procurar por contacto">
+  <div class="cliente-botoes">
+    <button id="btnProcurarCliente">Procurar</button>
+    <button id="btnLimparCliente">Limpar</button>
+  </div>
+</div>
+</section>
+<br>
+
+<!-- Produtos -->
+<section id="produtos-section">
+  <h2>Produtos</h2>
+  <table id="produtos-table">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nome</th>
+        <th>Preço</th>
+        <th>Descrição</th>        
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <div class="novo-produto">
+    <input type="text" id="produtoNome" placeholder="Nome">
+    <input type="number" id="produtoPreco" placeholder="Preço (€)" step="0.01">
+    <input type="text" id="produtoDescricao" placeholder="Descrição">
+    <button id="btnAdicionarProduto">Adicionar Produto</button>
+  </div>  
+</section>
+
+<br>
+<br>
+<br>
+<button onclick="logout()">Logout</button>
+
+<script src="adminDashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Login Administrador - Benucci's Pizza</title>
+  <link rel="icon" type="image/x-icon" href="images/favicon.png"> 
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<div>
+
+<div class="login-container">
+  <div class="form-section">
+    <header class="header-logo">
+    <img src="images/pizzaLogo.png" alt="Logo da Benucci's Pizza">
+    <h1>Login Administrador</h1>
+    </header>
+    <form id="adminLoginForm">
+      <div class="campo-form">
+        <label for="nome">Nome de utilizador</label>
+        <input type="text" id="nome" name="nome" placeholder="Nome de utilizador" required>
+      </div>
+      <div class="campo-form">
+        <label for="senha">Senha</label>
+        <input type="password" id="senha" name="senha" placeholder="Senha" required>
+      </div>
+
+      <button type="submit">Login</button>
+      <p class="message" id="message"></p>
+    </form>
+    <button onclick="window.location.href='index.html'">← Voltar</button>
+  </div>
+</div>
+
+<script src="adminLogin.js"></script>
+</body>
+</html>
