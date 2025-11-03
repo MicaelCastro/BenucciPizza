@@ -36,6 +36,7 @@ Browser moderno (Chrome, Firefox, Edge)
 📁 ESTRUTURA DO PROJETO
 ------------------------
 
+```
 BenucciPizza/
  ├─ Backend/              <-- Contém o backend Spring Boot
  │   └─ BenucciPizzaBackend/
@@ -54,7 +55,7 @@ BenucciPizza/
  │   ├─ DemoGerirClientes.png
  │   └─ DemoGerirProdutos.png
  └─ README.md             <-- Este ficheiro
-
+```
 
 
 🚀 PASSOS DE INSTALAÇÃO
