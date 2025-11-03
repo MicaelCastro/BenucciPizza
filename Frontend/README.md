@@ -12,6 +12,7 @@ O frontend comunica com o backend via REST API.
 
 🗂️ ESTRUTURA DE FICHEIROS
 --------------------------
+```
 Frontend/
  └─ BenucciPizzaFrontend/
      ├─ index.html                <-- Página inicial
@@ -41,7 +42,7 @@ Frontend/
          ├─ pizzaLogo.png
          ├─ fornoLenha.jpg
          └─ favicon.png
-
+```
 
 
 ⚙️ CONFIGURAÇÃO
